@@ -1,0 +1,14 @@
+# Environments
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Database & Media
+db.sqlite3
+media/
+
+# Local Models/Caches
+.cache/
